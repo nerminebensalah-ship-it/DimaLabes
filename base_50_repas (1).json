@@ -1,0 +1,3928 @@
+[
+ {
+  "id": "P01",
+  "nom": "Bsissa au lben",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "doux"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Bsissa sans sucre ajouté, avec du lben.",
+  "glucides_portion_g": 31.2,
+  "fibres_portion_g": 4.9,
+  "energie_kcal": 297,
+  "sel_ingredients_g": 0.22,
+  "sel_eleve": "non",
+  "statut_verification": "réserve restante",
+  "ingredients": [
+   {
+    "cle": "farine_orge",
+    "nom": "Bsissa (orge et pois chiches grillés)",
+    "grammes": 35,
+    "mesure": "3 c. à soupe bombées",
+    "code_ciqual": 9550
+   },
+   {
+    "cle": "lben",
+    "nom": "Lben",
+    "grammes": 200,
+    "mesure": "1 grand verre",
+    "code_ciqual": 19801
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "amande",
+    "nom": "Amandes",
+    "grammes": 10,
+    "mesure": "7 amandes",
+    "code_ciqual": 15000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P02",
+  "nom": "Œufs durs, pain complet et crudités",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Moitié crudités, un quart œufs, un quart pain complet.",
+  "glucides_portion_g": 27.1,
+  "fibres_portion_g": 5.1,
+  "energie_kcal": 329,
+  "sel_ingredients_g": 0.9,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 100,
+    "mesure": "2 œufs",
+    "code_ciqual": 22010
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 50,
+    "mesure": "2 tranches de pain complet",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 100,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "concombre",
+    "nom": "Concombre cru",
+    "grammes": 80,
+    "mesure": "½ concombre",
+    "code_ciqual": 20019
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P03",
+  "nom": "Lben, dattes et amandes",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "doux"
+  ],
+  "ramadan": "ftour_shour",
+  "conseil_assiette": "4 dattes maximum (28 g), avec le lben.",
+  "glucides_portion_g": 26.8,
+  "fibres_portion_g": 3.4,
+  "energie_kcal": 214,
+  "sel_ingredients_g": 0.25,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "lben",
+    "nom": "Lben",
+    "grammes": 200,
+    "mesure": "1 grand verre",
+    "code_ciqual": 19801
+   },
+   {
+    "cle": "datte",
+    "nom": "Dattes",
+    "grammes": 28,
+    "mesure": "4 dattes dénoyautées",
+    "code_ciqual": 13011
+   },
+   {
+    "cle": "amande",
+    "nom": "Amandes",
+    "grammes": 10,
+    "mesure": "8 amandes",
+    "code_ciqual": 15000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P04",
+  "nom": "Yaourt nature, pomme et noix",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "doux"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Yaourt sans sucre ajouté, fruit entier.",
+  "glucides_portion_g": 35.8,
+  "fibres_portion_g": 5.0,
+  "energie_kcal": 285,
+  "sel_ingredients_g": 0.48,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "yaourt",
+    "nom": "Yaourt nature",
+    "grammes": 125,
+    "mesure": "1 pot",
+    "code_ciqual": 19593
+   },
+   {
+    "cle": "pomme",
+    "nom": "Pomme",
+    "grammes": 150,
+    "mesure": "1 pomme",
+    "code_ciqual": 13039
+   },
+   {
+    "cle": "noix",
+    "nom": "Noix",
+    "grammes": 10,
+    "mesure": "3 cerneaux",
+    "code_ciqual": 15005
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P05",
+  "nom": "Tabouna, huile d'olive, olives et tomate",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Un seul morceau de tabouna (60 g) ; plat plus salé (olives) : ne pas resaler.",
+  "glucides_portion_g": 36.1,
+  "fibres_portion_g": 4.5,
+  "energie_kcal": 355,
+  "sel_ingredients_g": 1.15,
+  "sel_eleve": "oui",
+  "statut_verification": "réserve restante",
+  "ingredients": [
+   {
+    "cle": "tabouna",
+    "nom": "Pain tabouna",
+    "grammes": 60,
+    "mesure": "1 morceau de 60 g (taille d'une paume)",
+    "code_ciqual": 7100
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "olive_noire",
+    "nom": "Olives noires",
+    "grammes": 15,
+    "mesure": "4 olives rincées",
+    "code_ciqual": 13032
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 100,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "the",
+    "nom": "Thé vert sans sucre",
+    "grammes": 200,
+    "mesure": "1 verre, sans sucre",
+    "code_ciqual": 18155
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P06",
+  "nom": "Omelette au persil et pain complet",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Omelette cuite avec peu d'huile.",
+  "glucides_portion_g": 22.9,
+  "fibres_portion_g": 4.5,
+  "energie_kcal": 317,
+  "sel_ingredients_g": 0.96,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 100,
+    "mesure": "2 œufs",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 10,
+    "mesure": "1 poignée",
+    "code_ciqual": 11014
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 50,
+    "mesure": "2 tranches de pain complet",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P07",
+  "nom": "Café au lait, pain complet et fromage frais",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "neutre"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Café sans sucre.",
+  "glucides_portion_g": 31.1,
+  "fibres_portion_g": 3.6,
+  "energie_kcal": 239,
+  "sel_ingredients_g": 0.83,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "lait",
+    "nom": "Lait demi-écrémé",
+    "grammes": 150,
+    "mesure": "1 tasse",
+    "code_ciqual": 19041
+   },
+   {
+    "cle": "cafe",
+    "nom": "Café sans sucre",
+    "grammes": 100,
+    "mesure": "1 tasse",
+    "code_ciqual": 18004
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 50,
+    "mesure": "2 tranches de pain complet",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "ricotta",
+    "nom": "Ricotta",
+    "grammes": 40,
+    "mesure": "2 c. à soupe",
+    "code_ciqual": 19585
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P08",
+  "nom": "Pain complet, ricotta et miel",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "doux"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "1 c. à café de miel maximum.",
+  "glucides_portion_g": 30.2,
+  "fibres_portion_g": 3.6,
+  "energie_kcal": 150,
+  "sel_ingredients_g": 0.72,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 50,
+    "mesure": "2 tranches de pain complet",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "ricotta",
+    "nom": "Ricotta",
+    "grammes": 40,
+    "mesure": "2 c. à soupe",
+    "code_ciqual": 19585
+   },
+   {
+    "cle": "miel",
+    "nom": "Miel",
+    "grammes": 7,
+    "mesure": "1 c. à café maximum",
+    "code_ciqual": 31008
+   },
+   {
+    "cle": "the",
+    "nom": "Thé vert sans sucre",
+    "grammes": 200,
+    "mesure": "1 verre",
+    "code_ciqual": 18155
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P09",
+  "nom": "Salade de fruits et yaourt",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "doux"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Fruits entiers, sans sucre ni jus.",
+  "glucides_portion_g": 28.0,
+  "fibres_portion_g": 6.3,
+  "energie_kcal": 235,
+  "sel_ingredients_g": 0.13,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "orange",
+    "nom": "Orange",
+    "grammes": 130,
+    "mesure": "1 orange",
+    "code_ciqual": 13034
+   },
+   {
+    "cle": "pomme",
+    "nom": "Pomme",
+    "grammes": 60,
+    "mesure": "½ petite pomme",
+    "code_ciqual": 13039
+   },
+   {
+    "cle": "grenade",
+    "nom": "Grenade",
+    "grammes": 30,
+    "mesure": "2 c. à soupe de grains",
+    "code_ciqual": 13018
+   },
+   {
+    "cle": "yaourt",
+    "nom": "Yaourt nature",
+    "grammes": 125,
+    "mesure": "1 pot",
+    "code_ciqual": 19593
+   },
+   {
+    "cle": "amande",
+    "nom": "Amandes",
+    "grammes": 10,
+    "mesure": "8 amandes",
+    "code_ciqual": 15000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P10",
+  "nom": "Fèves au cumin et pain complet",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "shour",
+  "conseil_assiette": "Les fèves comptent comme féculent : peu de pain.",
+  "glucides_portion_g": 28.3,
+  "fibres_portion_g": 7.2,
+  "energie_kcal": 247,
+  "sel_ingredients_g": 0.53,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "feve",
+    "nom": "Fèves cuites",
+    "grammes": 120,
+    "mesure": "1 petit bol",
+    "code_ciqual": 20500
+   },
+   {
+    "cle": "cumin",
+    "nom": "Cumin",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11042
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "citron",
+    "nom": "Citron",
+    "grammes": 10,
+    "mesure": "quelques gouttes",
+    "code_ciqual": 13009
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 50,
+    "mesure": "½ tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "concombre",
+    "nom": "Concombre cru",
+    "grammes": 50,
+    "mesure": "¼ concombre",
+    "code_ciqual": 20019
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P11",
+  "nom": "Casse-croûte léger au thon",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pain complet, harissa en petite quantité.",
+  "glucides_portion_g": 28.6,
+  "fibres_portion_g": 5.7,
+  "energie_kcal": 346,
+  "sel_ingredients_g": 1.37,
+  "sel_eleve": "oui",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "thon",
+    "nom": "Thon au naturel",
+    "grammes": 50,
+    "mesure": "½ boîte",
+    "code_ciqual": 26039
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 60,
+    "mesure": "½ tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "poivron_cru",
+    "nom": "Poivron cru",
+    "grammes": 30,
+    "mesure": "quelques lanières",
+    "code_ciqual": 20041
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "P12",
+  "nom": "Lait chaud, dattes et noix",
+  "repas": "petit-déjeuner",
+  "gouts": [
+   "doux"
+  ],
+  "ramadan": "ftour_shour",
+  "conseil_assiette": "2 dattes maximum (14 g) : le lait et le pain apportent déjà des glucides.",
+  "glucides_portion_g": 32.1,
+  "fibres_portion_g": 3.9,
+  "energie_kcal": 277,
+  "sel_ingredients_g": 0.54,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "lait",
+    "nom": "Lait demi-écrémé",
+    "grammes": 200,
+    "mesure": "1 grand verre",
+    "code_ciqual": 19041
+   },
+   {
+    "cle": "datte",
+    "nom": "Dattes",
+    "grammes": 14,
+    "mesure": "2 dattes dénoyautées",
+    "code_ciqual": 13011
+   },
+   {
+    "cle": "noix",
+    "nom": "Noix",
+    "grammes": 10,
+    "mesure": "3 cerneaux",
+    "code_ciqual": 15005
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D01",
+  "nom": "Couscous au poulet et légumes",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Semoule sur un quart de l'assiette, légumes sur la moitié, pas de pain.",
+  "glucides_portion_g": 59.9,
+  "fibres_portion_g": 13.0,
+  "energie_kcal": 605,
+  "sel_ingredients_g": 0.57,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "semoule",
+    "nom": "Semoule de couscous cuite",
+    "grammes": 130,
+    "mesure": "≈ 9 c. à soupe",
+    "code_ciqual": 9683
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 100,
+    "mesure": "1 morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 80,
+    "mesure": "1 carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 80,
+    "mesure": "½ courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "navet",
+    "nom": "Navet cuit",
+    "grammes": 60,
+    "mesure": "½ navet",
+    "code_ciqual": 20321
+   },
+   {
+    "cle": "potiron",
+    "nom": "Citrouille cuite",
+    "grammes": 60,
+    "mesure": "1 morceau",
+    "code_ciqual": 20096
+   },
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 20,
+    "mesure": "1 c. à soupe",
+    "code_ciqual": 20507
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "curcuma",
+    "nom": "Curcuma",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11089
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D02",
+  "nom": "Couscous au poisson",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Semoule sur un quart, beaucoup de légumes.",
+  "glucides_portion_g": 54.5,
+  "fibres_portion_g": 10.2,
+  "energie_kcal": 562,
+  "sel_ingredients_g": 0.65,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "semoule",
+    "nom": "Semoule de couscous cuite",
+    "grammes": 130,
+    "mesure": "≈ 9 c. à soupe",
+    "code_ciqual": 9683
+   },
+   {
+    "cle": "dorade",
+    "nom": "Dorade au four",
+    "grammes": 120,
+    "mesure": "1 morceau",
+    "code_ciqual": 27031
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 60,
+    "mesure": "½ carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 80,
+    "mesure": "½ courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "potiron",
+    "nom": "Citrouille cuite",
+    "grammes": 60,
+    "mesure": "1 morceau",
+    "code_ciqual": 20096
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 40,
+    "mesure": "½ poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D03",
+  "nom": "Couscous à l'agneau et légumes",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Viande maigre, semoule sur un quart.",
+  "glucides_portion_g": 55.5,
+  "fibres_portion_g": 11.4,
+  "energie_kcal": 595,
+  "sel_ingredients_g": 0.34,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "semoule",
+    "nom": "Semoule de couscous cuite",
+    "grammes": 130,
+    "mesure": "≈ 9 c. à soupe",
+    "code_ciqual": 9683
+   },
+   {
+    "cle": "agneau",
+    "nom": "Agneau (gigot) braisé",
+    "grammes": 90,
+    "mesure": "1 petit morceau",
+    "code_ciqual": 21519
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 80,
+    "mesure": "1 carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "navet",
+    "nom": "Navet cuit",
+    "grammes": 60,
+    "mesure": "½ navet",
+    "code_ciqual": 20321
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 80,
+    "mesure": "½ courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 20,
+    "mesure": "1 c. à soupe",
+    "code_ciqual": 20507
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D04",
+  "nom": "Couscous aux légumes (semoule complète)",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Version végétarienne : les pois chiches apportent les protéines.",
+  "glucides_portion_g": 59.4,
+  "fibres_portion_g": 18.6,
+  "energie_kcal": 518,
+  "sel_ingredients_g": 0.52,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "semoule_complete",
+    "nom": "Semoule de couscous complète cuite",
+    "grammes": 110,
+    "mesure": "≈ 8 c. à soupe",
+    "code_ciqual": 9685
+   },
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 80,
+    "mesure": "4 c. à soupe",
+    "code_ciqual": 20507
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 80,
+    "mesure": "1 carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 100,
+    "mesure": "1 courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "navet",
+    "nom": "Navet cuit",
+    "grammes": 60,
+    "mesure": "½ navet",
+    "code_ciqual": 20321
+   },
+   {
+    "cle": "potiron",
+    "nom": "Citrouille cuite",
+    "grammes": 80,
+    "mesure": "1 morceau",
+    "code_ciqual": 20096
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D05",
+  "nom": "Makarouna sauce rouge au poulet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pâtes sur un quart, une grande salade à côté.",
+  "glucides_portion_g": 54.3,
+  "fibres_portion_g": 6.4,
+  "energie_kcal": 550,
+  "sel_ingredients_g": 0.55,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pates",
+    "nom": "Pâtes cuites",
+    "grammes": 140,
+    "mesure": "1 assiette creuse à moitié",
+    "code_ciqual": 9811
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 90,
+    "mesure": "1 morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 100,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 60,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "concombre",
+    "nom": "Concombre cru",
+    "grammes": 60,
+    "mesure": "½ concombre",
+    "code_ciqual": 20019
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D06",
+  "nom": "Makarouna au thon",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pâtes sur un quart, salade à côté. Plat plus salé (thon, câpres) : ne pas resaler.",
+  "glucides_portion_g": 52.1,
+  "fibres_portion_g": 6.0,
+  "energie_kcal": 469,
+  "sel_ingredients_g": 0.85,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pates",
+    "nom": "Pâtes cuites",
+    "grammes": 140,
+    "mesure": "1 assiette creuse à moitié",
+    "code_ciqual": 9811
+   },
+   {
+    "cle": "thon",
+    "nom": "Thon au naturel",
+    "grammes": 70,
+    "mesure": "¾ de boîte",
+    "code_ciqual": 26039
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 100,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "capres",
+    "nom": "Câpres",
+    "grammes": 3,
+    "mesure": "quelques câpres rincées",
+    "code_ciqual": 11040
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 100,
+    "mesure": "1 grand bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D07",
+  "nom": "Riz djerbien (rouz jerbi)",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Riz sur un quart, beaucoup de blettes et de persil.",
+  "glucides_portion_g": 54.4,
+  "fibres_portion_g": 8.3,
+  "energie_kcal": 536,
+  "sel_ingredients_g": 0.66,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "riz",
+    "nom": "Riz blanc cuit",
+    "grammes": 130,
+    "mesure": "1 louche ¼",
+    "code_ciqual": 9104
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 90,
+    "mesure": "1 morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "blette",
+    "nom": "Blettes cuites",
+    "grammes": 100,
+    "mesure": "1 poignée de blettes",
+    "code_ciqual": 20301
+   },
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 20,
+    "mesure": "1 c. à soupe",
+    "code_ciqual": 20507
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 15,
+    "mesure": "1 poignée",
+    "code_ciqual": 11014
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "curcuma",
+    "nom": "Curcuma",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11089
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "menthe_sechee",
+    "nom": "Menthe séchée",
+    "grammes": 0.5,
+    "mesure": "1 pincée",
+    "code_ciqual": 11029
+   },
+   {
+    "cle": "coriandre",
+    "nom": "Coriandre fraîche",
+    "grammes": 5,
+    "mesure": "quelques feuilles",
+    "code_ciqual": 11094
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D08",
+  "nom": "Ojja aux œufs",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Un petit morceau de pain complet pour saucer.",
+  "glucides_portion_g": 37.8,
+  "fibres_portion_g": 9.0,
+  "energie_kcal": 444,
+  "sel_ingredients_g": 1.28,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 100,
+    "mesure": "2 œufs",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 150,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 100,
+    "mesure": "1 poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 1,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D09",
+  "nom": "Ojja merguez",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Plat occasionnel (au plus 1 fois par semaine), salé : déconseillé si consigne sel réduit.",
+  "glucides_portion_g": 37.1,
+  "fibres_portion_g": 8.9,
+  "energie_kcal": 527,
+  "sel_ingredients_g": 2.67,
+  "sel_eleve": "oui",
+  "statut_verification": "réserve restante",
+  "ingredients": [
+   {
+    "cle": "merguez",
+    "nom": "Merguez cuite",
+    "grammes": 70,
+    "mesure": "2 merguez fines",
+    "code_ciqual": 30155
+   },
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 150,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 100,
+    "mesure": "1 poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 1,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D10",
+  "nom": "Ojja aux crevettes",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Un petit morceau de pain complet.",
+  "glucides_portion_g": 36.0,
+  "fibres_portion_g": 8.9,
+  "energie_kcal": 456,
+  "sel_ingredients_g": 2.64,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "crevette",
+    "nom": "Crevettes cuites",
+    "grammes": 100,
+    "mesure": "1 poignée",
+    "code_ciqual": 10007
+   },
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 150,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 100,
+    "mesure": "1 poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 1,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D11",
+  "nom": "Chakchouka aux œufs",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Moitié légumes, œufs, un peu de pain complet.",
+  "glucides_portion_g": 38.6,
+  "fibres_portion_g": 9.0,
+  "energie_kcal": 445,
+  "sel_ingredients_g": 1.05,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 120,
+    "mesure": "1 gros poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 120,
+    "mesure": "2 tomates",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 50,
+    "mesure": "½ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 100,
+    "mesure": "2 œufs",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D12",
+  "nom": "Lablabi",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Peu de pain dans le bol : les pois chiches sont déjà un féculent.",
+  "glucides_portion_g": 35.6,
+  "fibres_portion_g": 13.0,
+  "energie_kcal": 416,
+  "sel_ingredients_g": 0.7,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 100,
+    "mesure": "1 louche",
+    "code_ciqual": 20507
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "quelques morceaux de pain complet rassis",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "cumin",
+    "nom": "Cumin",
+    "grammes": 2,
+    "mesure": "1 c. à café",
+    "code_ciqual": 11042
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "citron",
+    "nom": "Citron",
+    "grammes": 10,
+    "mesure": "quelques gouttes",
+    "code_ciqual": 13009
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 75,
+    "mesure": "salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 75,
+    "mesure": "1 petite tomate",
+    "code_ciqual": 20385
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D13",
+  "nom": "Chorba frik au poulet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "ftour",
+  "conseil_assiette": "Une louche de chorba et une salade, sans brik frite.",
+  "glucides_portion_g": 26.8,
+  "fibres_portion_g": 8.2,
+  "energie_kcal": 336,
+  "sel_ingredients_g": 0.42,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "frik",
+    "nom": "Frik cuit",
+    "grammes": 100,
+    "mesure": "1 louche",
+    "code_ciqual": 51511
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 70,
+    "mesure": "1 petit morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "celeri",
+    "nom": "Céleri branche cuit",
+    "grammes": 20,
+    "mesure": "1 branche",
+    "code_ciqual": 20354
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 60,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 60,
+    "mesure": "½ tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "coriandre",
+    "nom": "Coriandre fraîche",
+    "grammes": 5,
+    "mesure": "quelques feuilles",
+    "code_ciqual": 11094
+   },
+   {
+    "cle": "menthe_sechee",
+    "nom": "Menthe séchée",
+    "grammes": 0.5,
+    "mesure": "1 pincée",
+    "code_ciqual": 11029
+   },
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 15,
+    "mesure": "1 c. à soupe",
+    "code_ciqual": 20507
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D14",
+  "nom": "Chorba langues d'oiseau au poulet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "ftour",
+  "conseil_assiette": "Une louche de chorba et une salade.",
+  "glucides_portion_g": 38.7,
+  "fibres_portion_g": 4.9,
+  "energie_kcal": 390,
+  "sel_ingredients_g": 0.45,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pates",
+    "nom": "Pâtes cuites",
+    "grammes": 100,
+    "mesure": "1 louche",
+    "code_ciqual": 9811
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 70,
+    "mesure": "1 petit morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "celeri",
+    "nom": "Céleri branche cuit",
+    "grammes": 20,
+    "mesure": "1 branche",
+    "code_ciqual": 20354
+   },
+   {
+    "cle": "coriandre",
+    "nom": "Coriandre fraîche",
+    "grammes": 5,
+    "mesure": "quelques feuilles",
+    "code_ciqual": 11094
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 60,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "menthe_sechee",
+    "nom": "Menthe séchée",
+    "grammes": 0.5,
+    "mesure": "1 pincée",
+    "code_ciqual": 11029
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D15",
+  "nom": "Soupe de lentilles et pain complet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "ftour",
+  "conseil_assiette": "Les lentilles sont un féculent : une seule petite tranche de pain.",
+  "glucides_portion_g": 46.8,
+  "fibres_portion_g": 18.2,
+  "energie_kcal": 463,
+  "sel_ingredients_g": 0.7,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "lentille",
+    "nom": "Lentilles cuites",
+    "grammes": 140,
+    "mesure": "1 bol",
+    "code_ciqual": 20360
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 50,
+    "mesure": "½ carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "cumin",
+    "nom": "Cumin",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11042
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 75,
+    "mesure": "salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 75,
+    "mesure": "1 petite tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D16",
+  "nom": "Loubia à l'agneau",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Haricots = féculent : peu de pain, salade à côté.",
+  "glucides_portion_g": 35.0,
+  "fibres_portion_g": 21.7,
+  "energie_kcal": 478,
+  "sel_ingredients_g": 0.66,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "haricot_blanc",
+    "nom": "Haricots blancs cuits",
+    "grammes": 120,
+    "mesure": "1 louche",
+    "code_ciqual": 20502
+   },
+   {
+    "cle": "agneau",
+    "nom": "Agneau (gigot) braisé",
+    "grammes": 60,
+    "mesure": "1 petit morceau",
+    "code_ciqual": 21519
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 90,
+    "mesure": "1 grand bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "cumin",
+    "nom": "Cumin",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11042
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D17",
+  "nom": "Marqa (marka) jelbana : petits pois et agneau",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Petits pois = féculent : pas de pomme de terre, peu de pain.",
+  "glucides_portion_g": 36.1,
+  "fibres_portion_g": 18.2,
+  "energie_kcal": 524,
+  "sel_ingredients_g": 0.62,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "petits_pois",
+    "nom": "Petits pois (jelbana) cuits",
+    "grammes": 150,
+    "mesure": "1 louche ½",
+    "code_ciqual": 20326
+   },
+   {
+    "cle": "agneau",
+    "nom": "Agneau (gigot) braisé",
+    "grammes": 80,
+    "mesure": "1 morceau",
+    "code_ciqual": 21519
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "artichaut",
+    "nom": "Fonds d'artichaut cuits",
+    "grammes": 80,
+    "mesure": "1 fond ½",
+    "code_ciqual": 20000
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 40,
+    "mesure": "½ poivron vert",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D18",
+  "nom": "Marqa de courgettes au poulet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Beaucoup de courgettes, pain complet en quantité limitée.",
+  "glucides_portion_g": 34.8,
+  "fibres_portion_g": 9.4,
+  "energie_kcal": 481,
+  "sel_ingredients_g": 1.24,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 200,
+    "mesure": "2 courgettes",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 100,
+    "mesure": "1 morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D19",
+  "nom": "Marqa de fèves à l'agneau",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Fèves = féculent : peu de pain.",
+  "glucides_portion_g": 31.2,
+  "fibres_portion_g": 8.5,
+  "energie_kcal": 480,
+  "sel_ingredients_g": 0.51,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "feve",
+    "nom": "Fèves cuites",
+    "grammes": 120,
+    "mesure": "1 louche",
+    "code_ciqual": 20500
+   },
+   {
+    "cle": "agneau",
+    "nom": "Agneau (gigot) braisé",
+    "grammes": 80,
+    "mesure": "1 morceau",
+    "code_ciqual": 21519
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 90,
+    "mesure": "1 grand bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D20",
+  "nom": "Mloukhia au bœuf",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Peu d'huile : retirer l'huile qui remonte en surface. Viande maigre, pain complet limité.",
+  "glucides_portion_g": 29.7,
+  "fibres_portion_g": 12.4,
+  "energie_kcal": 424,
+  "sel_ingredients_g": 0.89,
+  "sel_eleve": "non",
+  "statut_verification": "réserve restante",
+  "ingredients": [
+   {
+    "cle": "meloukhia",
+    "nom": "Mloukhia (poudre de corète)",
+    "grammes": 15,
+    "mesure": "1 c. à soupe bombée de poudre",
+    "code_ciqual": 51500
+   },
+   {
+    "cle": "boeuf_hache",
+    "nom": "Bœuf haché 5 % cuit",
+    "grammes": 90,
+    "mesure": "1 morceau de bœuf maigre",
+    "code_ciqual": 6251
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 80,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "laurier",
+    "nom": "Laurier",
+    "grammes": 0.2,
+    "mesure": "1 feuille",
+    "code_ciqual": 11053
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D21",
+  "nom": "Gnaouia (gombos) à l'agneau",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pain complet limité.",
+  "glucides_portion_g": 35.3,
+  "fibres_portion_g": 10.5,
+  "energie_kcal": 481,
+  "sel_ingredients_g": 0.98,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "gombo",
+    "nom": "Gombo cuit",
+    "grammes": 150,
+    "mesure": "1 louche",
+    "code_ciqual": 58103
+   },
+   {
+    "cle": "agneau",
+    "nom": "Agneau (gigot) braisé",
+    "grammes": 80,
+    "mesure": "1 morceau",
+    "code_ciqual": 21519
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "piment",
+    "nom": "Piment vert",
+    "grammes": 10,
+    "mesure": "1 piment vert",
+    "code_ciqual": 20151
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D22",
+  "nom": "Tajine tunisien au poulet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Une part de tajine cuit au four (pomme de terre non frite), avec une grande salade, sans pain. Fromage : ne pas resaler.",
+  "glucides_portion_g": 20.8,
+  "fibres_portion_g": 4.0,
+  "energie_kcal": 437,
+  "sel_ingredients_g": 0.61,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 100,
+    "mesure": "2 œufs",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "poulet",
+    "nom": "Blanc de poulet grillé",
+    "grammes": 60,
+    "mesure": "quelques morceaux",
+    "code_ciqual": 36018
+   },
+   {
+    "cle": "pdt",
+    "nom": "Pomme de terre cuite à l'eau",
+    "grammes": 90,
+    "mesure": "1 petite pomme de terre (cuite à l'eau ou au four)",
+    "code_ciqual": 4003
+   },
+   {
+    "cle": "fromage",
+    "nom": "Fromage râpé (emmental)",
+    "grammes": 15,
+    "mesure": "1 c. à soupe râpé",
+    "code_ciqual": 12115
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 10,
+    "mesure": "1 poignée",
+    "code_ciqual": 11014
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 80,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 80,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D23",
+  "nom": "Salade méchouia, œuf et thon",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Moitié méchouia, thon et œuf, un peu de pain complet.",
+  "glucides_portion_g": 37.0,
+  "fibres_portion_g": 8.5,
+  "energie_kcal": 433,
+  "sel_ingredients_g": 1.26,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 120,
+    "mesure": "1 gros poivron grillé",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 100,
+    "mesure": "2 tomates grillées",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon grillé",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "thon",
+    "nom": "Thon au naturel",
+    "grammes": 50,
+    "mesure": "½ boîte",
+    "code_ciqual": 26039
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D24",
+  "nom": "Salade tunisienne au thon",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Plat plus salé (olives, thon) : ne pas resaler, olives à limiter si sel réduit.",
+  "glucides_portion_g": 35.9,
+  "fibres_portion_g": 8.3,
+  "energie_kcal": 449,
+  "sel_ingredients_g": 1.54,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 120,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "concombre",
+    "nom": "Concombre cru",
+    "grammes": 100,
+    "mesure": "½ concombre",
+    "code_ciqual": 20019
+   },
+   {
+    "cle": "poivron_cru",
+    "nom": "Poivron cru",
+    "grammes": 50,
+    "mesure": "½ poivron",
+    "code_ciqual": 20041
+   },
+   {
+    "cle": "oignon",
+    "nom": "Oignon cru",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20034
+   },
+   {
+    "cle": "thon",
+    "nom": "Thon au naturel",
+    "grammes": 50,
+    "mesure": "½ boîte",
+    "code_ciqual": 26039
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   },
+   {
+    "cle": "olive_noire",
+    "nom": "Olives noires",
+    "grammes": 15,
+    "mesure": "4 olives rincées",
+    "code_ciqual": 13032
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D25",
+  "nom": "Dorade grillée, méchouia et pomme de terre",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pomme de terre sur un quart, pas de pain.",
+  "glucides_portion_g": 33.2,
+  "fibres_portion_g": 5.6,
+  "energie_kcal": 446,
+  "sel_ingredients_g": 0.33,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "dorade",
+    "nom": "Dorade au four",
+    "grammes": 130,
+    "mesure": "1 portion",
+    "code_ciqual": 27031
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 100,
+    "mesure": "1 poivron grillé",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "1 tomate grillée",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "pdt",
+    "nom": "Pomme de terre cuite à l'eau",
+    "grammes": 150,
+    "mesure": "1 pomme de terre moyenne",
+    "code_ciqual": 4003
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "citron",
+    "nom": "Citron",
+    "grammes": 10,
+    "mesure": "quelques gouttes",
+    "code_ciqual": 13009
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D26",
+  "nom": "Loup au four, légumes rôtis et riz",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Riz sur un quart, légumes sur la moitié.",
+  "glucides_portion_g": 47.8,
+  "fibres_portion_g": 4.8,
+  "energie_kcal": 511,
+  "sel_ingredients_g": 0.38,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "loup",
+    "nom": "Loup au four",
+    "grammes": 130,
+    "mesure": "1 portion",
+    "code_ciqual": 27030
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 100,
+    "mesure": "1 courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 60,
+    "mesure": "½ poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "riz",
+    "nom": "Riz blanc cuit",
+    "grammes": 120,
+    "mesure": "1 louche",
+    "code_ciqual": 9104
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "citron",
+    "nom": "Citron",
+    "grammes": 10,
+    "mesure": "quelques gouttes",
+    "code_ciqual": 13009
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D27",
+  "nom": "Sardines grillées et salade tunisienne",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pain complet limité.",
+  "glucides_portion_g": 33.9,
+  "fibres_portion_g": 6.6,
+  "energie_kcal": 506,
+  "sel_ingredients_g": 1.16,
+  "sel_eleve": "non",
+  "statut_verification": "réserve restante",
+  "ingredients": [
+   {
+    "cle": "sardine",
+    "nom": "Sardines grillées",
+    "grammes": 120,
+    "mesure": "120 g de chair cuite (≈ 3 à 4 sardines)",
+    "code_ciqual": 26136
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 120,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "concombre",
+    "nom": "Concombre cru",
+    "grammes": 100,
+    "mesure": "½ concombre",
+    "code_ciqual": 20019
+   },
+   {
+    "cle": "oignon",
+    "nom": "Oignon cru",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20034
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D28",
+  "nom": "Maquereau au four et pommes de terre",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pomme de terre sur un quart, haricots verts sur la moitié.",
+  "glucides_portion_g": 35.7,
+  "fibres_portion_g": 7.4,
+  "energie_kcal": 502,
+  "sel_ingredients_g": 0.26,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "maquereau",
+    "nom": "Maquereau au four",
+    "grammes": 120,
+    "mesure": "1 portion",
+    "code_ciqual": 26019
+   },
+   {
+    "cle": "pdt_four",
+    "nom": "Pomme de terre cuite au four",
+    "grammes": 150,
+    "mesure": "1 pomme de terre moyenne",
+    "code_ciqual": 4002
+   },
+   {
+    "cle": "haricot_vert",
+    "nom": "Haricots verts cuits",
+    "grammes": 160,
+    "mesure": "1 grand bol",
+    "code_ciqual": 20320
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 5,
+    "mesure": "1 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "citron",
+    "nom": "Citron",
+    "grammes": 10,
+    "mesure": "quelques gouttes",
+    "code_ciqual": 13009
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D29",
+  "nom": "Kefta grillée et salade",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Viande grillée, sans friture.",
+  "glucides_portion_g": 34.3,
+  "fibres_portion_g": 7.1,
+  "energie_kcal": 435,
+  "sel_ingredients_g": 0.98,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "boeuf_hache",
+    "nom": "Bœuf haché 5 % cuit",
+    "grammes": 100,
+    "mesure": "3 boulettes",
+    "code_ciqual": 6251
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 10,
+    "mesure": "1 poignée",
+    "code_ciqual": 11014
+   },
+   {
+    "cle": "cumin",
+    "nom": "Cumin",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11042
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 100,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "concombre",
+    "nom": "Concombre cru",
+    "grammes": 80,
+    "mesure": "½ concombre",
+    "code_ciqual": 20019
+   },
+   {
+    "cle": "oignon",
+    "nom": "Oignon cru",
+    "grammes": 45,
+    "mesure": "¼ oignon en salade + oignon râpé dans la farce",
+    "code_ciqual": 20034
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D30",
+  "nom": "Poulet rôti, légumes et pommes de terre",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pomme de terre sur un quart, légumes sur la moitié.",
+  "glucides_portion_g": 36.5,
+  "fibres_portion_g": 6.5,
+  "energie_kcal": 430,
+  "sel_ingredients_g": 0.34,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "poulet",
+    "nom": "Blanc de poulet grillé",
+    "grammes": 120,
+    "mesure": "1 blanc de poulet",
+    "code_ciqual": 36018
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 80,
+    "mesure": "1 carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 80,
+    "mesure": "½ courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "pdt_four",
+    "nom": "Pomme de terre cuite au four",
+    "grammes": 150,
+    "mesure": "1 pomme de terre moyenne",
+    "code_ciqual": 4002
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "paprika",
+    "nom": "Paprika",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11049
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D31",
+  "nom": "Escalope de dinde sauce tomate, riz et haricots verts",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Riz sur un quart, haricots verts sur la moitié.",
+  "glucides_portion_g": 50.8,
+  "fibres_portion_g": 7.9,
+  "energie_kcal": 491,
+  "sel_ingredients_g": 0.27,
+  "sel_eleve": "non",
+  "statut_verification": "réserve restante",
+  "ingredients": [
+   {
+    "cle": "dinde",
+    "nom": "Escalope de dinde grillée",
+    "grammes": 120,
+    "mesure": "1 escalope",
+    "code_ciqual": 36306
+   },
+   {
+    "cle": "riz",
+    "nom": "Riz blanc cuit",
+    "grammes": 130,
+    "mesure": "1 louche ¼",
+    "code_ciqual": 9104
+   },
+   {
+    "cle": "haricot_vert",
+    "nom": "Haricots verts cuits",
+    "grammes": 150,
+    "mesure": "1 grand bol",
+    "code_ciqual": 20320
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce tomate",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D32",
+  "nom": "Brick à l'œuf au four et salade méchouia",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Brick cuite au four au lieu d'être frite. Plat plus salé (brick, thon, câpres) : ne pas resaler.",
+  "glucides_portion_g": 32.0,
+  "fibres_portion_g": 6.5,
+  "energie_kcal": 373,
+  "sel_ingredients_g": 0.91,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "brick",
+    "nom": "Feuille de brick cuite au four",
+    "grammes": 17,
+    "mesure": "1 feuille (17 g)",
+    "code_ciqual": 23430
+   },
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "thon",
+    "nom": "Thon au naturel",
+    "grammes": 30,
+    "mesure": "1 c. à soupe",
+    "code_ciqual": 26039
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 5,
+    "mesure": "quelques feuilles",
+    "code_ciqual": 11014
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 120,
+    "mesure": "1 poivron grillé",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 100,
+    "mesure": "2 tomates grillées",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 30,
+    "mesure": "1 petite tranche",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "capres",
+    "nom": "Câpres",
+    "grammes": 3,
+    "mesure": "quelques câpres rincées",
+    "code_ciqual": 11040
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D33",
+  "nom": "Kafteji léger (kefteji)",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Légumes et pomme de terre rôtis au four avec peu d'huile, non frits ; pas de pain.",
+  "glucides_portion_g": 30.5,
+  "fibres_portion_g": 8.2,
+  "energie_kcal": 395,
+  "sel_ingredients_g": 0.64,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pdt",
+    "nom": "Pomme de terre cuite à l'eau",
+    "grammes": 100,
+    "mesure": "1 petite pomme de terre",
+    "code_ciqual": 4003
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 100,
+    "mesure": "1 poivron",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "courgette",
+    "nom": "Courgette cuite",
+    "grammes": 80,
+    "mesure": "½ courgette",
+    "code_ciqual": 20021
+   },
+   {
+    "cle": "potiron",
+    "nom": "Citrouille cuite",
+    "grammes": 60,
+    "mesure": "1 morceau",
+    "code_ciqual": 20096
+   },
+   {
+    "cle": "oeuf",
+    "nom": "Œuf",
+    "grammes": 100,
+    "mesure": "2 œufs",
+    "code_ciqual": 22000
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "1 tomate",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 5,
+    "mesure": "quelques brins",
+    "code_ciqual": 11014
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D34",
+  "nom": "Mermez (pois chiches et agneau)",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pois chiches = féculent : pas de pain, salade à côté.",
+  "glucides_portion_g": 29.4,
+  "fibres_portion_g": 12.5,
+  "energie_kcal": 485,
+  "sel_ingredients_g": 0.31,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "pois_chiche",
+    "nom": "Pois chiches cuits",
+    "grammes": 100,
+    "mesure": "1 louche",
+    "code_ciqual": 20507
+   },
+   {
+    "cle": "agneau",
+    "nom": "Agneau (gigot) braisé",
+    "grammes": 80,
+    "mesure": "1 morceau",
+    "code_ciqual": 21519
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 80,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 50,
+    "mesure": "½ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "poivron",
+    "nom": "Poivron cuit",
+    "grammes": 50,
+    "mesure": "½ poivron vert",
+    "code_ciqual": 19999
+   },
+   {
+    "cle": "coriandre_graine",
+    "nom": "Tabel (coriandre en graines)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de tabel",
+    "code_ciqual": 11026
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 0.5,
+    "mesure": "1 pincée de karouia",
+    "code_ciqual": 11064
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D35",
+  "nom": "Calamars en sauce et riz",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale",
+   "piquant"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Riz sur un quart, salade à côté.",
+  "glucides_portion_g": 47.8,
+  "fibres_portion_g": 4.2,
+  "energie_kcal": 488,
+  "sel_ingredients_g": 2.46,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "calmar",
+    "nom": "Calamars cuits",
+    "grammes": 120,
+    "mesure": "1 portion",
+    "code_ciqual": 10037
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 100,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "harissa",
+    "nom": "Harissa",
+    "grammes": 5,
+    "mesure": "1 c. à café, à part (facultative)",
+    "code_ciqual": 11112
+   },
+   {
+    "cle": "riz",
+    "nom": "Riz blanc cuit",
+    "grammes": 120,
+    "mesure": "1 louche",
+    "code_ciqual": 9104
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 60,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 20,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D36",
+  "nom": "Salade de poulpe",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Pain complet limité.",
+  "glucides_portion_g": 36.2,
+  "fibres_portion_g": 6.3,
+  "energie_kcal": 447,
+  "sel_ingredients_g": 2.17,
+  "sel_eleve": "oui",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "poulpe",
+    "nom": "Poulpe cuit",
+    "grammes": 120,
+    "mesure": "1 portion",
+    "code_ciqual": 10079
+   },
+   {
+    "cle": "tomate",
+    "nom": "Tomate crue",
+    "grammes": 100,
+    "mesure": "1 tomate",
+    "code_ciqual": 20385
+   },
+   {
+    "cle": "oignon",
+    "nom": "Oignon cru",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20034
+   },
+   {
+    "cle": "persil",
+    "nom": "Persil frais",
+    "grammes": 10,
+    "mesure": "1 poignée",
+    "code_ciqual": 11014
+   },
+   {
+    "cle": "citron",
+    "nom": "Citron",
+    "grammes": 15,
+    "mesure": "½ citron",
+    "code_ciqual": 13009
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D37",
+  "nom": "Lentilles en sauce aux légumes et riz complet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Lentilles et riz ensemble : petites portions de chaque.",
+  "glucides_portion_g": 51.9,
+  "fibres_portion_g": 15.7,
+  "energie_kcal": 472,
+  "sel_ingredients_g": 0.3,
+  "sel_eleve": "non",
+  "statut_verification": "corrigé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "lentille",
+    "nom": "Lentilles cuites",
+    "grammes": 120,
+    "mesure": "1 louche",
+    "code_ciqual": 20360
+   },
+   {
+    "cle": "riz_complet",
+    "nom": "Riz complet cuit",
+    "grammes": 60,
+    "mesure": "½ louche",
+    "code_ciqual": 9103
+   },
+   {
+    "cle": "carotte",
+    "nom": "Carotte cuite",
+    "grammes": 60,
+    "mesure": "½ carotte",
+    "code_ciqual": 20353
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 30,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "laitue",
+    "nom": "Laitue",
+    "grammes": 60,
+    "mesure": "1 bol de salade",
+    "code_ciqual": 20031
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   },
+   {
+    "cle": "cumin",
+    "nom": "Cumin",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11042
+   },
+   {
+    "cle": "oeuf_dur",
+    "nom": "Œuf dur",
+    "grammes": 50,
+    "mesure": "1 œuf",
+    "code_ciqual": 22010
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ },
+ {
+  "id": "D38",
+  "nom": "Marqa de chou-fleur au poulet",
+  "repas": "déjeuner / dîner",
+  "gouts": [
+   "sale"
+  ],
+  "ramadan": "",
+  "conseil_assiette": "Beaucoup de chou-fleur, pain complet limité.",
+  "glucides_portion_g": 34.9,
+  "fibres_portion_g": 9.9,
+  "energie_kcal": 488,
+  "sel_ingredients_g": 1.05,
+  "sel_eleve": "non",
+  "statut_verification": "validé (2e vérification)",
+  "ingredients": [
+   {
+    "cle": "chou_fleur",
+    "nom": "Chou-fleur cuit",
+    "grammes": 180,
+    "mesure": "1 grand bol",
+    "code_ciqual": 20017
+   },
+   {
+    "cle": "poulet_cuisse",
+    "nom": "Cuisse de poulet bouillie (sans os ni peau)",
+    "grammes": 100,
+    "mesure": "1 morceau",
+    "code_ciqual": 36030
+   },
+   {
+    "cle": "tomate_cuite",
+    "nom": "Tomate cuite",
+    "grammes": 80,
+    "mesure": "sauce",
+    "code_ciqual": 20358
+   },
+   {
+    "cle": "concentre",
+    "nom": "Concentré de tomate",
+    "grammes": 10,
+    "mesure": "1 c. à café",
+    "code_ciqual": 20268
+   },
+   {
+    "cle": "carvi",
+    "nom": "Karouia (carvi)",
+    "grammes": 1,
+    "mesure": "1 pincée",
+    "code_ciqual": 11064
+   },
+   {
+    "cle": "huile_olive",
+    "nom": "Huile d'olive",
+    "grammes": 9,
+    "mesure": "2 c. à café",
+    "code_ciqual": 17270
+   },
+   {
+    "cle": "pain_complet",
+    "nom": "Pain complet",
+    "grammes": 60,
+    "mesure": "⅓ de baguette complète",
+    "code_ciqual": 7110
+   },
+   {
+    "cle": "oignon_cuit",
+    "nom": "Oignon cuit",
+    "grammes": 25,
+    "mesure": "¼ oignon",
+    "code_ciqual": 20035
+   },
+   {
+    "cle": "ail",
+    "nom": "Ail",
+    "grammes": 3,
+    "mesure": "1 gousse",
+    "code_ciqual": 11000
+   }
+  ],
+  "source": "Anses-Ciqual 2025, doi:10.57745/RDMHWY"
+ }
+]
